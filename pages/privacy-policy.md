@@ -5,9 +5,9 @@ updated: "2026-12-13T05:11:08.738+11:00"
 url: "https://www.curatedtech.au/p/privacy-policy.html"
 ---
 <p><strong>Effective Date:</strong> 8 December 2026<br />
-<strong>Website:</strong> Curated Tech Ideas by CuratedTech (<a href="https://www.curatedtech.au/">https://www.curatedtech.au/</a>)</p>
+<strong>Website:</strong> Curated Tech Ideas by Jianfa Tsai (<a href="https://www.curatedtech.au/">https://www.curatedtech.au/</a>)</p>
 
-<p>Your privacy is important to us. This Privacy Policy explains what information is collected when you visit <strong>Curated Tech Ideas by CuratedTech</strong>, how that information is used, and the choices you have regarding your data.</p>
+<p>Your privacy is important to us. This Privacy Policy explains what information is collected when you visit <strong>Curated Tech Ideas by Jianfa Tsai</strong>, how that information is used, and the choices you have regarding your data.</p>
 
 <h2>1. Information We Collect</h2>
 

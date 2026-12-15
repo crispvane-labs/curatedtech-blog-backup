@@ -4,9 +4,9 @@ published: "2026-11-25T05:43:59.815+11:00"
 updated: "2026-12-01T07:58:44.861+11:00"
 url: "https://www.curatedtech.au/p/contact.html"
 ---
-<h2>Contact Curated Tech Ideas by CuratedTech</h2>
+<h2>Contact Curated Tech Ideas by Jianfa Tsai</h2>
 
-<p>Thank you for visiting <strong>Curated Tech Ideas by CuratedTech</strong>. Whether you have a question about a tutorial, want to report a broken link or factual correction, have a privacy enquiry, or would like to suggest a topic, I welcome genuine reader feedback.</p>
+<p>Thank you for visiting <strong>Curated Tech Ideas by Jianfa Tsai</strong>. Whether you have a question about a tutorial, want to report a broken link or factual correction, have a privacy enquiry, or would like to suggest a topic, I welcome genuine reader feedback.</p>
 
 <h2>How to Reach Me</h2>
 

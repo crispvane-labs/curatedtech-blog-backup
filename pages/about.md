@@ -4,9 +4,9 @@ published: "2026-11-22T11:41:43.944+11:00"
 updated: "2026-12-01T08:02:43.978+11:00"
 url: "https://www.curatedtech.au/p/about.html"
 ---
-<h2>About Curated Tech Ideas by CuratedTech</h2>
+<h2>About Curated Tech Ideas by Jianfa Tsai</h2>
 
-<p>Welcome to <strong>Curated Tech Ideas by CuratedTech</strong> — an independent blog dedicated to practical technology guides, artificial intelligence workflows, creator audio setups, productivity systems, and everyday problem-solving.</p>
+<p>Welcome to <strong>Curated Tech Ideas by Jianfa Tsai</strong> — an independent blog dedicated to practical technology guides, artificial intelligence workflows, creator audio setups, productivity systems, and everyday problem-solving.</p>
 
 <p>My goal with this blog is simple: document real workflows, hands-on hardware comparisons, software troubleshooting steps, and thoughtful observations in plain, structured language so readers can save time, avoid costly mistakes, and build better daily systems.</p>
 
@@ -33,7 +33,7 @@ url: "https://www.curatedtech.au/p/about.html"
 
 <h2>Editorial Approach &amp; Transparency</h2>
 
-<p>Every guide published here aims to be clear, honest about trade-offs, and grounded in practical utility. Articles and ideas published on this website are authored by CuratedTech, with artificial intelligence (AI) tools used only for proofreading, grammar, formatting, titles, and labels. You can read more about how content on this site is produced and how third-party services operate on our <a href="https://www.curatedtech.au/p/disclaimer.html">Disclaimer</a>, <a href="https://www.curatedtech.au/p/privacy-policy.html">Privacy Policy</a>, and <a href="https://www.curatedtech.au/p/terms-of-use.html">Terms of Use</a> pages.</p>
+<p>Every guide published here aims to be clear, honest about trade-offs, and grounded in practical utility. Articles and ideas published on this website are authored by Jianfa Tsai, with artificial intelligence (AI) tools used only for proofreading, grammar, formatting, titles, and labels. You can read more about how content on this site is produced and how third-party services operate on our <a href="https://www.curatedtech.au/p/disclaimer.html">Disclaimer</a>, <a href="https://www.curatedtech.au/p/privacy-policy.html">Privacy Policy</a>, and <a href="https://www.curatedtech.au/p/terms-of-use.html">Terms of Use</a> pages.</p>
 
 <h2>Get in Touch</h2>
 
